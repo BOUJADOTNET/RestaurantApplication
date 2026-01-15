@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Restaurant.DAL/Restaurant.DAL.csproj" Id="30432a6d-b794-479d-b454-791c199a39c1" />
+  <Project Path="Restaurant.Models/Restaurant.Models.csproj" Id="c0ff5dc5-edef-4b7a-ade0-c013fa043803" />
+  <Project Path="RestaurantUI/RestaurantUI.csproj" />
+</Solution>
